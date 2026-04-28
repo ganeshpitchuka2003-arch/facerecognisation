@@ -1,0 +1,8 @@
+flask
+flask-cors
+numpy
+opencv-contrib-python
+face_recognition
+# dlib is required by face_recognition.
+# On Windows: pip install dlib‑<version>‑cp<pyver>‑win_amd64.whl (pre-built wheel)
+# On Linux/Mac: pip install dlib   (compiles from source — needs cmake & C++ build tools)
